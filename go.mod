@@ -3,7 +3,7 @@ module github.com/honeycombio/honeytail
 go 1.27.3
 
 require (
-	github.com/go-sql-driver/mysql v1.10.1
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/honeycombio/dynsampler-go v0.6.4
 	github.com/honeycombio/gonx v1.3.1-0.20171118020637-f9b2468e9ef8
 	github.com/honeycombio/libhoney-go v1.27.1
@@ -11,12 +11,12 @@ require (
 	github.com/honeycombio/urlshaper v0.0.0-20240715213722-6ba2583df080
 	github.com/jeromer/syslogparser v1.1.0
 	github.com/jessevdk/go-flags v1.6.1
-	github.com/klauspost/compress v1.20.3
+	github.com/klauspost/compress v1.20.5
 	github.com/kr/logfmt v0.0.0-20210122060352-19f9bcb100e6
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/tenebris-tech/tail v1.0.5
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.50.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
